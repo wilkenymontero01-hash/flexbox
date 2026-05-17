@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    height: 100vh;
+}
+.container {
+    display: flex;
+    height: 100vh;
+}
+.barra-lateral {
+    width: 320px;
+    border-right: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+.usuario {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+.usuario-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.usuario-info img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+.usuario-info h4{
+    font-size: 14px;
+}
+.usuario-info p{
+    font-size: 12px;
+    color: gray;
+}
+.boton-chat {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+    border-bottom: 1px solid #ddd;
+
+}
+
+.boton-chat button{
+
+    background-color: #A491D2;
+    color: white;
+    border: none;
+    padding: 12px 45px;
+    font-size: 15px;
+    cursor: pointer;
+
+}
+
+.boton-chat button:hover{
+
+    background-color: #8c78c0;
+
+}
+
+
+.contacto{
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+
+}
+
+.contacto img{
+
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+
+}
+
+.contacto h4{
+
+    font-size: 15px;
+    margin-bottom: 3px;
+
+}
+
+.contacto p{
+
+    font-size: 13px;
+    color: gray;
+
+}
+
+
+
+.principal{
+
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f8f8f8;
+
+}
+
+.contenido-central{
+
+    text-align: center;
+    width: 500px;
+
+}
+
+.contenido-central img{
+
+    width: 250px;
+    margin-bottom: 25px;
+
+}
+
+.contenido-central h1{
+
+    font-size: 45px;
+    margin-bottom: 10px;
+    font-weight: normal;
+
+}
+
+.contenido-central p{
+
+    color: #555;
+    line-height: 1.5;
+    font-size: 16px;
+}
